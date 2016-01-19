@@ -1,0 +1,1 @@
+NineWorldsDeep started as a core library for other projects in the Nine Worlds Deep ecosystem, and currently I am working on folding all previous projects into one central code base for the WPF/C# world (plans to keep Gauntlet for the Android world, and a currently in progress Rails app for the cloud, but all C# code will eventually be here).
